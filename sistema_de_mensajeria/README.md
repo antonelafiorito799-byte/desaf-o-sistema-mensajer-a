@@ -17,6 +17,5 @@ Dentro de la sección de contactos, agregró el botón nuevo chat.
 
 ## Sitio desplegado
 
-Repositorio: https://github.com/antonelafiorito799-byte/desaf-o-flex-css.github.io/tree/main 
-
+Repositorio: https://github.com/antonelafiorito799-byte/desaf-o-flex-css.github.io
 
